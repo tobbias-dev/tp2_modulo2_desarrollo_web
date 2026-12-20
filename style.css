@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #1abc9c;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    margin: 30px 0;
+    scroll-margin-top: 120px;
+}
+
+section h2 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.caja {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #1abc9c;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1abc9c;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #16a085;
+    transform: scale(1.05);
+}
+
+.btn-secundario {
+    background-color: #95a5a6;
+}
+
+.btn-secundario:hover {
+    background-color: #7f8c8d;
+}
+
+/* Calculadora */
+#calculadora input {
+    width: 48%;
+    margin-bottom: 10px;
+}
+
+.botones-calc {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.btn-op {
+    flex: 1;
+    font-size: 20px;
+}
+
+#resultado {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Tareas */
+#form-tarea {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#input-tarea {
+    flex: 1;
+}
+
+#lista-tareas {
+    list-style: none;
+}
+
+#lista-tareas li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.3s;
+}
+
+#lista-tareas li:hover {
+    background-color: #f7f7f7;
+}
+
+#lista-tareas li span {
+    cursor: pointer;
+    flex: 1;
+}
+
+#lista-tareas li.completada span {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+.btn-eliminar {
+    background-color: #e74c3c;
+    padding: 5px 10px;
+    font-size: 14px;
+}
+
+.btn-eliminar:hover {
+    background-color: #c0392b;
+}
+
+#contador {
+    margin-top: 10px;
+    color: #777;
+    font-size: 14px;
+}
+
+/* Galería */
+#imagen-principal {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: opacity 0.4s;
+}
+
+#titulo-imagen {
+    text-align: center;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+#miniaturas {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.miniatura {
+    width: 100px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 5px;
+    cursor: pointer;
+    opacity: 0.6;
+    border: 3px solid transparent;
+    transition: opacity 0.3s, transform 0.3s, border-color 0.3s;
+}
+
+.miniatura:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.miniatura.activa {
+    opacity: 1;
+    border-color: #1abc9c;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2c3e50;
+    color: white;
+    margin-top: 40px;
+}

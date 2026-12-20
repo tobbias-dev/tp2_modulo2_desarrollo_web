@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP Final Módulo 2 - JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mi App en JavaScript</h1>
+        <nav>
+            <ul>
+                <li><a href="#calculadora">Calculadora</a></li>
+                <li><a href="#tareas">Lista de tareas</a></li>
+                <li><a href="#galeria">Galería</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="calculadora">
+            <h2>Calculadora</h2>
+            <div class="caja">
+                <input type="number" id="num1" placeholder="Número 1">
+                <input type="number" id="num2" placeholder="Número 2">
+                <div class="botones-calc">
+                    <button class="btn-op" data-op="+">+</button>
+                    <button class="btn-op" data-op="-">-</button>
+                    <button class="btn-op" data-op="*">x</button>
+                    <button class="btn-op" data-op="/">÷</button>
+                </div>
+                <p id="resultado">Resultado: -</p>
+                <button id="btn-limpiar" class="btn-secundario">Limpiar</button>
+            </div>
+        </section>
+
+        <section id="tareas">
+            <h2>Lista de tareas</h2>
+            <div class="caja">
+                <form id="form-tarea">
+                    <input type="text" id="input-tarea" placeholder="Escribí una tarea...">
+                    <button type="submit">Agregar</button>
+                </form>
+                <ul id="lista-tareas"></ul>
+                <p id="contador"></p>
+            </div>
+        </section>
+
+        <section id="galeria">
+            <h2>Galería de imágenes</h2>
+            <div class="caja">
+                <img id="imagen-principal" src="" alt="Imagen principal">
+                <p id="titulo-imagen"></p>
+                <div id="miniaturas"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Trabajo Final - Módulo 2: Introducción a JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
